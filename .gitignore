@@ -6,8 +6,7 @@ node_modules/
 logs/
 *.log
 
-# Environnement
-.env
+
 
 # Cache
 .cache/
